@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Club Penguin</title>
+  <link href="cp-icon.ico" rel="icon" type="image/x-icon">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="form">
+
+      <div class="row">
+        <label>Penguin Name:</label>
+        <input type="text" id="user">
+      </div>
+
+      <div class="row">
+        <label>Password:</label>
+        <input type="password" id="pass">
+      </div>
+
+      <div class="checkbox">
+        <input type="checkbox">
+        <span>Remember me on this computer</span>
+      </div>
+
+      <div class="checkbox">
+        <input type="checkbox">
+        <span>Remember my password</span>
+      </div>
+
+      <button onclick="login()">Login</button>
+
+      <div class="links">
+        <a>Forgot your password?</a><br><br>
+        <span>Don't have a penguin?</span><br>
+        <a>Create a free account now</a><br><br>
+        <a>New Club Penguin Rules</a><br><br>
+        <a>Back</a>
+      </div>
+
+    </div>
+
+    <img src="note.png" class="note">
+
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
